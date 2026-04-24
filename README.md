@@ -9,9 +9,9 @@ Företaget heter PayFlow Systems och bygger en betalplattform för e-handel. De 
 ### Problem
 
 Företaget har problem med:
-Buggar i produktion
-Manuell deployment
-Ingen tydlig testprocess
+Buggar i produktion,
+Manuell deployment,
+Ingen tydlig testprocess,
 Stressiga releaser
 
 Detta leder till downtime och höga kostnader.
@@ -37,7 +37,7 @@ Continuous Deployment: kod släpps automatiskt direkt
 
  Val: Continuous Delivery eftersom det är säkrare för företaget.
 
-### YAML 
+```yaml
 name: CI Pipeline
 
 on:
@@ -62,3 +62,4 @@ jobs:
 
       - name: Test
         run: dotnet test
+```
